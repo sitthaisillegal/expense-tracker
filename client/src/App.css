@@ -1,0 +1,165 @@
+:root {
+  /* M3 color roles (light theme, a teal/green seed color) */
+  --md-primary: #146c2e;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #a6f5ab;
+  --md-on-primary-container: #002106;
+  --md-surface: #fbfdf7;
+  --md-on-surface: #191c19;
+  --md-surface-variant: #dde5da;
+  --md-on-surface-variant: #414942;
+  --md-outline: #717971;
+  --md-error: #ba1a1a;
+  --md-error-container: #ffdad6;
+  --md-on-error-container: #410002;
+
+  --md-shape-sm: 8px;
+  --md-shape-md: 12px;
+  --md-shape-lg: 20px;
+  --md-shape-full: 999px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--md-surface);
+  color: var(--md-on-surface);
+  font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.app h1 {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 24px;
+  color: var(--md-on-surface);
+}
+
+/* --- Card surface (M3 "filled card") --- */
+.expense-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: var(--md-surface-variant);
+  padding: 20px;
+  border-radius: var(--md-shape-lg);
+  margin-bottom: 24px;
+}
+
+.expense-form input,
+.expense-form select {
+  flex: 1 1 140px;
+  padding: 12px 16px;
+  border: 1px solid var(--md-outline);
+  border-radius: var(--md-shape-sm);
+  background: var(--md-surface);
+  color: var(--md-on-surface);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.expense-form input:focus,
+.expense-form select:focus {
+  border-color: var(--md-primary);
+  border-width: 2px;
+}
+
+/* --- M3 Filled Button --- */
+.expense-form button {
+  padding: 12px 24px;
+  background: var(--md-primary);
+  color: var(--md-on-primary);
+  border: none;
+  border-radius: var(--md-shape-full);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.expense-form button:hover {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.3), 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.expense-form button:active {
+  background: color-mix(in srgb, var(--md-primary) 85%, black);
+}
+
+.error {
+  width: 100%;
+  background: var(--md-error-container);
+  color: var(--md-on-error-container);
+  padding: 10px 16px;
+  border-radius: var(--md-shape-sm);
+  font-size: 13px;
+  margin: 0;
+}
+
+/* --- Total summary --- */
+.app h3 {
+  background: var(--md-primary-container);
+  color: var(--md-on-primary-container);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: var(--md-shape-full);
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+/* --- Table styled as M3 data list --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--md-surface);
+  border-radius: var(--md-shape-md);
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+}
+
+thead {
+  background: var(--md-surface-variant);
+}
+
+th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--md-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 14px 16px;
+  font-size: 14px;
+  border-top: 1px solid var(--md-surface-variant);
+}
+
+tbody tr:hover {
+  background: color-mix(in srgb, var(--md-surface-variant) 50%, transparent);
+}
+
+/* --- Delete button as M3 text button --- */
+td button {
+  background: none;
+  border: none;
+  color: var(--md-error);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: var(--md-shape-full);
+}
+
+td button:hover {
+  background: var(--md-error-container);
+}
