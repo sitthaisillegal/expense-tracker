@@ -2,6 +2,8 @@
 
 A full-stack expense tracking app built as a learning project to practice React, Node.js/Express, MongoDB, and Docker.
 
+📄 [Full Project Report](docs/Expense_Tracker_Project_Report.docx)
+
 ## Tech Stack
 
 **Frontend:** React (Vite), Axios, custom Material 3–inspired CSS
